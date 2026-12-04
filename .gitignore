@@ -1,5 +1,6 @@
-# Problem inputs
+# Problem inputs & inputs with known answers.
 */input.txt
+*/check.txt
 
 # If I temporarily solved in Python first
 */temp.py   
