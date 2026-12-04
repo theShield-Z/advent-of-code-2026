@@ -2,5 +2,8 @@
 */input.txt
 */check.txt
 
-# If I temporarily solved in Python first
-*/temp.py   
+*/temp.*
+
+.vscode/
+.idea/
+__pychache__
